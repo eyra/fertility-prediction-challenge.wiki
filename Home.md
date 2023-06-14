@@ -66,9 +66,9 @@ using:
 docker run -v "$(pwd)/data:/data"  eyra-rank predict /data/test_data_liss_2_subjects.csv
 ```
 
-### Miniconda
+### Anaconda
 
-To test your implementation directly via miniconda, first create a new conda environment:
+To test your implementation directly via anaconda, first create a new conda environment:
 
 ```bash
 conda env create -f environment.yml --no-default-packages

@@ -42,7 +42,7 @@ measuring F1 score, precision, recall and overall accuracy as explained [here](h
 
 ## How to test your implementation?
 
-You can test your implementation either via Docker or directly via miniconda.
+You can test your implementation either via Docker or directly via anaconda.
 
 ### Docker
 

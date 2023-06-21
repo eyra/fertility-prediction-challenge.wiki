@@ -78,5 +78,5 @@ conda activate eyra-rank
 Then, run the script:
 
 ```bash
-python3 script.py predict
+python3 src/script.py predict data/test_data_liss_2_subjects.csv
 ```

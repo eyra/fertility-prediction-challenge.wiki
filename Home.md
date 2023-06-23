@@ -31,7 +31,8 @@ To score your predictions you can use the [script](https://github.com/eyra/ferti
 part of the script using the following command:
 
 ```bash
-python3 script.py score predictions.csv data/test_data_liss_2_subjects_ground_truth.csv
+python src/script.py predict data/fake_data.csv --out=predictions.csv
+python src/script.py score predictions.csv data/fake_data_ground_truth.csv 
 ```
 
 Replace `predictions.csv` and `data/test_data_liss_2_subjects_ground_truth.csv`

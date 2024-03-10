@@ -27,15 +27,14 @@ conda env export
 
 ## How to evaluate your method?
 
-To score your predictions you can use the [script](https://github.com/eyra/fertility-prediction-challenge/blob/master/src/script.py) in scoring mode. Run the score
-part of the script using the following command:
+To score your predictions you can use the run [script](https://github.com/eyra/fertility-prediction-challenge/blob/master/run.py) in scoring mode. Run the score part of the script using the following command:
 
 ```bash
-python src/script.py predict data/fake_data.csv --out=predictions.csv
-python src/script.py score predictions.csv data/fake_data_ground_truth.csv 
+python run.py predict data/PreFer_fake_data.csv --out=predictions.csv
+python run.py score predictions.csv data/PreFer_fake_outcome.csv 
 ```
 
-Replace `predictions.csv` and `data/test_data_liss_2_subjects_ground_truth.csv`
+Replace `predictions.csv` and `data/PreFer_fake_outcome.csv`
 with the paths to your prediction and ground truth files.
 
 After running the command, an output csv file will be created with the performance scores, 

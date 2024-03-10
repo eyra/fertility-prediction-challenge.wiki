@@ -15,7 +15,7 @@ To fork and clone [this repository](https://github.com/eyra/fertility-prediction
 git clone https://github.com/<your-username>/fertility-prediction-challenge.git
 ```
 
-## How to update files in your forked repository 
+## How to update files in your forked repository?
 Update the files in your forked repository in one of the following ways:
 * Edit the scripts directly in your github repository as explained [here](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files).
 * Change the files locally and then upload them to your github repository [manually](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).

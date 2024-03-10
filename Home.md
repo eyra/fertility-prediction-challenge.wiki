@@ -15,6 +15,11 @@ To fork and clone [this repository](https://github.com/eyra/fertility-prediction
 git clone https://github.com/<your-username>/fertility-prediction-challenge.git
 ```
 
+### How to update files in your forked repository 
+Update the files in your forked repository in one of the following ways:
+* Edit the scripts directly in your github repository as explained [here](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files).
+* Change the files locally and then upload them to your github repository [manually](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).
+* Use Git through the command line or use [GitHub Desktop](https://docs.github.com/en/desktop). Clone (i.e. save all the repo files on your computer) the repository as described [here](https://github.com/eyra/fertility-prediction-challenge/wiki#how-to-fork-and-clone-this-repository). Edit the files locally (on your computer) using the software that you normally use to work with Python or R scripts. After editing and saving the files, commit the changes (i.e. save changes in the local repository) as explained [here](https://docs.github.com/en/desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project-in-github-desktop). Then push the commit (i.e. upload changed version to your online repository) as explained [here](https://docs.github.com/en/desktop/making-changes-in-a-branch/pushing-changes-to-github-from-github-desktop). 
 
 ## How to add dependencies?
 

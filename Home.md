@@ -46,7 +46,7 @@ You can test your implementation either via Docker or directly via anaconda.
 
 ### Docker
 
-First, install Docker from [their website](https://www.docker.com).
+First, install [Docker](https://www.docker.com).
 To test your implementation via Docker, build the Docker image:
 
 ```bash
@@ -63,7 +63,7 @@ This should run the script with the example data. You can run it against other d
 using:
 
 ```bash
-docker run -v "$(pwd)/data:/data"  eyra-rank predict /data/test_data_liss_2_subjects.csv
+docker run -v "$(pwd)/data:/data"  eyra-rank predict /data/PreFer_fake_data.csv
 ```
 
 ### Anaconda
@@ -78,5 +78,5 @@ conda activate eyra-rank
 Then, run the script:
 
 ```bash
-python3 src/script.py predict data/test_data_liss_2_subjects.csv
+python3 run.py predict data/PreFer_fake_data.csv
 ```

@@ -1,4 +1,4 @@
-# PreFer Challenge scope
+# Challenge scope
 
 ## Research problem
 Accurate predictions of the number and timing of children are crucial for effective resource allocation in society. However, despite many studies in the social sciences, we have no clear understanding of which factors are most important for fertility prediction or how well we are able to predict fertility behaviour.

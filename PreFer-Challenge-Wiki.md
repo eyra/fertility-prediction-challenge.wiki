@@ -10,7 +10,7 @@ To gain insight into how well methods are able to predict fertility within a thr
 
 The PreFer challenge data is separated into a training dataset for tuning your method and a holdout dataset that is to validate your method performance. After [submission](https://github.com/eyra/fertility-prediction-challenge/tree/master#how-to-submit-your-method) your method will be run on the holdout data. Your performance scores on the holdout data will be added to the leaderboards, so your scores can be compared to the performance scores of other methods.
 
-ℹ️ Leaderboards are generated at fixed time points, check out ([important dates](https://preferdatachallenge.nl/#important-dates)) for leaderboard submission deadlines. 
+ℹ️ Leaderboards are generated at fixed time points, check out [important dates](https://preferdatachallenge.nl/#important-dates) for leaderboard submission deadlines. 
 
 The following leaderboards will be available:
 

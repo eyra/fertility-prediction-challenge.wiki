@@ -21,14 +21,27 @@ Update the files in your forked repository in one of the following ways:
 * Change the files locally and then upload them to your github repository [manually](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).
 * Use Git through the command line or use [GitHub Desktop](https://docs.github.com/en/desktop). Clone (i.e. save all the repo files on your computer) the repository as described [here](https://github.com/eyra/fertility-prediction-challenge/wiki#how-to-fork-and-clone-this-repository). Edit the files locally (on your computer) using the software that you normally use to work with Python or R scripts. After editing and saving the files, commit the changes (i.e. save changes in the local repository) as explained [here](https://docs.github.com/en/desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project-in-github-desktop). Then push the commit (i.e. upload changed version to your online repository) as explained [here](https://docs.github.com/en/desktop/making-changes-in-a-branch/pushing-changes-to-github-from-github-desktop). 
 
-## How to add dependencies?
+## How to add or edit dependencies (libraries/packages)?
 
-Dependencies need to be added to the `environment.yml`. They can be copied from
-the output of the following command:
+### Python
+Check out the ```environment.yml``` file to see which libraries are installed by default. You can add or remove libraries from this ```environment.yml``` file as you desire. 
+
+They can be copied from the output of the following command:
 
 ```bash
 conda env export
 ```
+
+It is recommended to state particular versions (i.e. `pandas=1.5` rather than `pandas>=1.5`). Import the libraries in your `submission.py` file.
+
+### R
+No packages are pre-installed. 
+
+Add packages to the ```packages.R``` file: 
+
+```install.packages(c("dplyr","data.table","tidyr"), repos="https://cran.r-project.org")```
+
+List the used packages in your `submission.R` file (i.e. by adding ```library(c("dplyr","data.table","tidyr"))```).
 
 ## How to evaluate your method?
 

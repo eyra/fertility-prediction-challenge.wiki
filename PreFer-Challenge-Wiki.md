@@ -1,10 +1,29 @@
-# Challenge scope
+# Scope
 
 ## Research problem
 Accurate predictions of the number and timing of children are crucial for effective resource allocation in society. However, despite many studies in the social sciences, we have no clear understanding of which factors are most important for fertility prediction or how well we are able to predict fertility behaviour.
 
 ## Purpose statement
 To gain insight into how well methods are able to predict fertility within a three year period (2021-2023), based on survey data from previous years (2007-2020) of people in the [LISS panel](https://www.centerdata.nl/en/liss-panel) who were aged 18-45 in 2020. The LISS panel is a representative online longitudinal panel of Dutch households.
+
+# Leaderboards
+
+The [LISS panel](https://www.centerdata.nl/en/liss-panel) challenge data is separated into an example dataset for tuning your method and a holdout dataset that will be used to validate your method performance. After [submission](https://github.com/eyra/fertility-prediction-challenge/tree/master#how-to-submit-your-method) your method will be run on the holdout data. Your performance scores on the holdout data will be added to the leaderboards, so your scores can be compared to the performance scores of other methods.
+
+ℹ️ Leaderboards are generated at fixed time points, check out ([important dates](https://preferdatachallenge.nl/#important-dates)) for leaderboard submission deadlines. 
+
+The following leaderboards will be available:
+
+- [F1](https://www.educative.io/answers/what-is-the-f1-score)\*
+- [Precision](https://developers.google.com/machine-learning/crash-course/classification/precision-and-recall)\*
+- [Recall](https://developers.google.com/machine-learning/crash-course/classification/precision-and-recall)\*
+- Overall [accuracy](https://developers.google.com/machine-learning/crash-course/classification/accuracy)
+
+\*_For the prediction of having a child in 2021-2023 (positive class)_.
+
+For this challenge the F1 leaderboard is the main leaderboard.
+
+ℹ️ The Python code that is used to calculate the metrics for the challenge leaderboards is included in this repo. Check out [score.py](https://github.com/eyra/fertility-prediction-challenge/blob/master/score.py).
 
 # Frequently Asked Questions
 
@@ -50,21 +69,6 @@ Add packages to the ```packages.R``` file:
 ```install.packages(c("dplyr","data.table","tidyr"), repos="https://cran.r-project.org")```
 
 List the used packages in your `submission.R` file (i.e. by adding ```library(c("dplyr","data.table","tidyr"))```).
-
-## How to evaluate your method?
-
-To score your predictions you can use the run [script](https://github.com/eyra/fertility-prediction-challenge/blob/master/run.py) in scoring mode. Run the score part of the script using the following command:
-
-```bash
-python run.py predict data/PreFer_fake_data.csv --out=predictions.csv
-python run.py score predictions.csv data/PreFer_fake_outcome.csv 
-```
-
-Replace `predictions.csv` and `data/PreFer_fake_outcome.csv`
-with the paths to your prediction and ground truth files.
-
-After running the command, an output csv file will be created with the performance scores, 
-measuring F1 score, precision, recall and overall accuracy as explained [here](https://github.com/eyra/fertility-prediction-challenge#leaderboards).
 
 ## How to test your implementation?
 
